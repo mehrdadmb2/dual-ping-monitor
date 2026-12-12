@@ -1,9 +1,11 @@
 {
   "version": 4,
   "schema_version": "4.0",
-  "latest": "2026-12-10",
-  "generated_at": "2026-12-10T15:44:52.759Z",
+  "latest": "2026-12-12",
+  "generated_at": "2026-12-12T00:52:43.237Z",
   "dates": [
+    "2026-12-12",
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -69,7 +71,7 @@
     "cloudflare": true
   },
   "snapshots": {
-    "github": 2,
-    "cloudflare": 189
+    "github": 1,
+    "cloudflare": 11
   }
 }
